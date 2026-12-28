@@ -1,27 +1,27 @@
 {
-  "version": "1.0.22",
-  "tag": "v1.0.22",
-  "fileName": "grwm-launcher-1.0.22-setup.exe",
-  "downloadUrl": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.22/grwm-launcher-1.0.22-setup.exe",
-  "sha256": "b8a6441321fe93bd033fe556e48c9052c4c25a4871278a359e8efc3c8d69523f",
-  "updatedAt": "2026-12-28T01:21:40.401181+00:00",
+  "version": "1.0.23",
+  "tag": "v1.0.23",
+  "fileName": "grwm-launcher-1.0.23-setup.exe",
+  "downloadUrl": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.23/grwm-launcher-1.0.23-setup.exe",
+  "sha256": "13a80950a6163482bce2df47ace2ff79ccda205646231ce0f74441ea61f7cae0",
+  "updatedAt": "2026-12-28T01:25:05.571048+00:00",
   "variants": {
     "portable": {
-      "fileName": "grwm-launcher-1.0.22-portable.exe",
-      "url": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.22/grwm-launcher-1.0.22-portable.exe",
-      "sha256": "6d68aa130759e5ed33db5755b453ac8430a6750c4683be47158141c2a1e6b5c5",
+      "fileName": "grwm-launcher-1.0.23-portable.exe",
+      "url": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.23/grwm-launcher-1.0.23-portable.exe",
+      "sha256": "ba695516490aad6fad4dec3509b87bdec12c5c031b9cfe76037745af80236e39",
       "size": 13948416
     },
     "setupExe": {
-      "fileName": "grwm-launcher-1.0.22-setup.exe",
-      "url": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.22/grwm-launcher-1.0.22-setup.exe",
-      "sha256": "b8a6441321fe93bd033fe556e48c9052c4c25a4871278a359e8efc3c8d69523f",
-      "size": 3667370
+      "fileName": "grwm-launcher-1.0.23-setup.exe",
+      "url": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.23/grwm-launcher-1.0.23-setup.exe",
+      "sha256": "13a80950a6163482bce2df47ace2ff79ccda205646231ce0f74441ea61f7cae0",
+      "size": 3666947
     },
     "setupMsi": {
-      "fileName": "grwm-launcher-1.0.22.msi",
-      "url": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.22/grwm-launcher-1.0.22.msi",
-      "sha256": "1aaac1a07f37166aed44f3ec7722b08d3ccbf279c4b2187eb49f504d75c2f5b6",
+      "fileName": "grwm-launcher-1.0.23.msi",
+      "url": "https://github.com/grwm-minecraft/grwm-launcher-releases/releases/download/v1.0.23/grwm-launcher-1.0.23.msi",
+      "sha256": "611523ef2c18423e66105a3e3c97de9556acda329464db242493895f5e45bdcc",
       "size": 5160960
     }
   }
